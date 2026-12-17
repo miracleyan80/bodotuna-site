@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>漫画制作（AI作画）｜ボードゲームでツナグ手</title>
+<meta name="description" content="インタビューで伺ったお話や制度の説明文を漫画にします。構成とネームは人が考え、作画にAIを使います。採用広報・社内向け資料・サービス紹介の漫画制作のご相談を受け付けています。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.section-title { left: 0; transform: none; }
+.subpage-hero p, .mission-reminder { text-wrap: balance; }
+.mg-flow figcaption span { display: inline-block; }
+.mg-flow { display: grid; grid-template-columns: 1fr 28px 1fr 28px 1fr; gap: 14px; align-items: center; max-width: 660px; margin: 32px auto 0; }
+.mg-flow figure { margin: 0; text-align: center; }
+.mg-flow img { width: 100%; max-height: 220px; object-fit: contain; }
+.mg-flow figcaption { margin-top: 10px; font-size: 15px; font-weight: 800; line-height: 1.5; }
+.mg-flow .arw { color: var(--orange); font-size: 26px; font-weight: 900; text-align: center; }
+.mg-hero { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; max-width: 720px; margin: 32px auto 0; }
+.mg-hero img { width: 100%; border-radius: 12px; border: 4px solid white; box-shadow: 0 5px 0 rgba(91,70,54,0.14); }
+.mg-work { display: grid; grid-template-columns: 260px 1fr; gap: 30px; align-items: center; }
+.mg-work img { width: 100%; border-radius: 12px; border: 2px solid var(--border); }
+.mg-btn { display: inline-block; background: var(--orange-deep); color: white; font-weight: 800; font-size: 16px; padding: 10px 24px; border-radius: 999px; }
+.mg-btn:hover { background: var(--brown); color: white; }
+.mg-price { max-width: 420px; margin: 0 auto; }
+.mg-note { text-align: center; font-size: 15px; color: var(--brown-light); margin: 24px 0; }
+.mg-role { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 800px; margin: 0 auto; }
+.mg-role > div { background: white; border: 3px solid var(--border); border-radius: 20px; padding: 24px 26px; }
+.mg-role > div:first-child { border-color: var(--yellow); }
+.mg-role h3 { font-size: 18px; font-weight: 900; margin-bottom: 8px; }
+.mg-role p { font-size: 16px; line-height: 1.9; }
+@media (max-width: 600px) {
+  .mg-flow { grid-template-columns: 1fr 14px 1fr 14px 1fr; gap: 6px; }
+  .mg-flow figcaption { font-size: 13px; }
+  .mg-flow .arw { font-size: 18px; }
+  .mg-role { grid-template-columns: 1fr; }
+  .mg-hero { gap: 6px; }
+  .mg-hero img { border-width: 2px; border-radius: 8px; }
+  .mg-work { grid-template-columns: 1fr; }
+  .mg-work > a { max-width: 240px; margin: 0 auto; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">🎲</span>
+      ボードゲームで<span>ツナグ手</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="community.html">居場所事業</a></li>
+      <li><a href="gakudo.html">学童イベント</a></li>
+      <li><a href="game-creation.html">ゲーム化事業</a></li>
+      <li><a href="manga.html" class="current">漫画制作</a></li>
+      <li><a href="training.html">法人研修</a></li>
+      <li><a href="sponsor.html" class="nav-cta">パートナー募集</a></li>
+    </ul>
+    <button class="menu-toggle" aria-label="メニュー">☰</button>
+  </nav>
+</header>
+
+<section class="subpage-hero">
+  <div class="subpage-hero-inner">
+    <span class="subpage-breadcrumb">居場所を支える事業</span>
+    <h1>文章では読まれにくいことを、<br><span class="accent">漫画で</span>伝える</h1>
+    <p>
+      インタビューで伺ったお話や制度の説明文を、漫画にします。<br>
+      構成とネームは人が考え、作画にAIを使います。
+    </p>
+    <div class="mg-hero">
+      <img src="images/manga-tabeta-02.jpg" alt="漫画「たべたのだあれ」2ページ目。女の子がパグのゲームに駆け寄る場面">
+      <img src="images/manga-tabeta-03.jpg" alt="漫画「たべたのだあれ」3ページ目。パグを押すとベロが出て、親子が驚く場面">
+      <img src="images/manga-tabeta-10.jpg" alt="漫画「たべたのだあれ」10ページ目。女の子がパグをほおに寄せて笑う場面">
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--cream);">
+  <div class="container">
+    <div class="title-wrap"><h2 class="section-title">制作した漫画</h2></div>
+    <div class="content-block mg-work">
+      <a href="https://note.com/ynagayama/n/n4b55f9e9c4ba" target="_blank" rel="noopener"><img src="images/manga-tabeta-01.jpg" alt="漫画「たべたのだあれ」の1ページ目" loading="lazy"></a>
+      <div>
+        <h3>ボドツナ物語「たべたのだあれ」</h3>
+        <p>ボードゲームのイベントで出会った親子のお話を、10ページの漫画にしました。パグのゲームを気に入った女の子が、次の週に別の会場まで会いに来てくれた、実際の出来事です。</p>
+        <p><a href="https://note.com/ynagayama/n/n4b55f9e9c4ba" target="_blank" rel="noopener" class="mg-btn">全10ページを読む（note）→</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="title-wrap"><h2 class="section-title">こんなときに、ご相談ください</h2></div>
+    <div class="content-block">
+      <ul class="info-list">
+        <li>自分や家族、活動の体験談を、漫画として残したい</li>
+        <li>社員インタビューを載せているが、最後まで読んでもらえない</li>
+        <li>採用ページで、仕事の様子を具体的に伝えたい</li>
+        <li>制度やサービスの説明が長く、要点が伝わらない</li>
+        <li>社内向けのマニュアルや研修資料を、読みやすくしたい</li>
+        <li>イベントや商品の使い方を、初めての人にも分かるように見せたい</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--cream);">
+  <div class="container">
+    <div class="title-wrap"><h2 class="section-title">人が考えて、AIで描きます</h2></div>
+    <div class="mg-role">
+      <div><h3>人が行うこと</h3><p>お話の聞き取り、構成、ネーム、キャラクターの設定、絵の確認、セリフ入れは、人が行います。何を伝える漫画にするかは、AIに任せません。</p></div>
+      <div><h3>AIを使うこと</h3><p>ネームが決まった後の作画に、画像生成AIを使います。絵を描く時間を短くできるので、構成とネームの確認に時間をかけられます。</p></div>
+    </div>
+    <div class="mg-flow">
+      <figure><img src="images/manga-step-text.svg" alt="文章が書かれた資料"><figcaption>元になる文章</figcaption></figure>
+      <span class="arw">→</span>
+      <figure><img src="images/manga-step-name.svg" alt="コマ割りと人物を線で描いたネーム"><figcaption><span>ネーム</span><span>（下描き）</span></figcaption></figure>
+      <span class="arw">→</span>
+      <figure><img src="images/manga-step-finish.svg" alt="色のついた漫画のページ"><figcaption>漫画</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--cream);">
+  <div class="container">
+    <div class="title-wrap"><h2 class="section-title">ご依頼から納品までの流れ</h2></div>
+    <ol class="step-list">
+      <li class="step-item"><div class="step-number">1</div><div class="step-content"><h4>ご相談（無料）</h4><p>フォームからご連絡ください。漫画にしたい内容、使う場所、ご希望の時期を伺います。</p></div></li>
+      <li class="step-item"><div class="step-number">2</div><div class="step-content"><h4>内容の確認とお見積り</h4><p>元になる記事や資料を読み、ページ数・費用・納期をご提案します。資料がない場合は、お話を伺って内容をまとめます。</p></div></li>
+      <li class="step-item"><div class="step-number">3</div><div class="step-content"><h4>構成とネームの作成</h4><p>どの場面を、どの順番で、何コマで見せるかを決め、ネーム（漫画の下描き）を作ります。<strong>作画に入る前に、ここでセリフと流れを確認していただきます。</strong></p></div></li>
+      <li class="step-item"><div class="step-number">4</div><div class="step-content"><h4>キャラクターの決定</h4><p>登場人物の髪型・服装・表情を決めます。ページが変わっても同じ人物に見えるように、作画の基準になる絵を先に作ります。</p></div></li>
+      <li class="step-item"><div class="step-number">5</div><div class="step-content"><h4>作画</h4><p>確認いただいたネームに沿って、画像生成AIで絵を作ります。人物や小物がネームと違っていないかを、1コマずつ人が確認します。</p></div></li>
+      <li class="step-item"><div class="step-number">6</div><div class="step-content"><h4>セリフ入れと納品</h4><p>セリフは絵ができた後に、人が文字として入れます。内容を確認していただき、修正したうえで画像データをお渡しします。</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="title-wrap"><h2 class="section-title">料金目安</h2></div>
+    <div class="price-card featured mg-price">
+      <h4>個人のお話を漫画にする場合</h4>
+      <div class="price">1本 5万円〜</div>
+      <p class="price-sub">インタビューから漫画の納品まで</p>
+      <ul>
+        <li>お話を伺うインタビュー</li>
+        <li>構成とネームの作成</li>
+        <li>作画とセリフ入れ</li>
+      </ul>
+    </div>
+    <p class="mg-note">※ 金額は税抜表記です。内容やページ数により変わります。<br>※ 記事や資料をもとにした漫画など、そのほかのご依頼もお見積りします。お見積りは無料です。</p>
+    <div class="mission-reminder">
+      ご依頼で得た収益は、<strong>地域の居場所活動</strong>を続けるための運営資金に充てています。
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--cream);">
+  <div class="container">
+    <div class="title-wrap"><h2 class="section-title">よくあるご質問</h2></div>
+    <div class="faq-list">
+      <div class="faq-item"><p class="faq-q">漫画の元になる文章がなくても依頼できますか？</p><p class="faq-a">ご依頼いただけます。お話を伺い、漫画にする内容を一緒にまとめます。</p></div>
+      <div class="faq-item"><p class="faq-q">制作費用はどのくらいかかりますか？</p><p class="faq-a">個人のお話を伺って漫画にする場合は、1本5万円からです。内容によって変わりますので、まずは無料相談でご要望をお聞かせください。</p></div>
+      <div class="faq-item"><p class="faq-q">AIを使っていることは公表する必要がありますか？</p><p class="faq-a">掲載先によって決まりが異なります。掲載先の決まりを確認したうえで、表記のしかたを一緒に決めます。</p></div>
+      <div class="faq-item"><p class="faq-q">完成した漫画の著作権はどうなりますか？</p><p class="faq-a">使用できる範囲と権利の扱いは、制作を始める前に書面で取り決めます。AIで作った絵は、著作権が認められない場合があります。その点も事前にご説明します。</p></div>
+      <div class="faq-item"><p class="faq-q">好きな漫画家の絵柄に似せてもらえますか？</p><p class="faq-a">実在する作家や作品に似せた絵柄のご依頼は、お受けしていません。目的に合う絵柄を、一からご提案します。</p></div>
+      <div class="faq-item"><p class="faq-q">実在の社員を登場させられますか？</p><p class="faq-a">ご本人の了承をいただいたうえで、写真などを参考にキャラクターを作ります。</p></div>
+      <div class="faq-item"><p class="faq-q">秘密保持契約（NDA）には対応できますか？</p><p class="faq-a">対応できます。お見積りの段階でお申し付けください。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- フォーム -->
+<section class="form-section" id="contact">
+  <div class="container">
+    <div class="title-wrap"><h2 class="section-title">無料相談</h2></div>
+    <p class="section-lead">内容が固まっていない段階でも、ご相談いただけます。</p>
+    <div class="form-card">
+      <h3>漫画制作 ご相談フォーム</h3>
+      <p class="form-lead">1営業日以内にご返信いたします。</p>
+      <form action="https://formsubmit.co/miracle.yan80@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="【ボドツナHP】漫画制作のご相談">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="true">
+        <input type="hidden" name="_next" value="https://bodotuna.com/thanks.html">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="form-group"><label>会社・団体名</label><input type="text" name="会社・団体名"></div>
+        <div class="form-group"><label>お名前<span class="required">必須</span></label><input type="text" name="お名前" required></div>
+        <div class="form-group"><label>メールアドレス<span class="required">必須</span></label><input type="email" name="email" required></div>
+        <div class="form-group"><label>漫画にしたい内容<span class="required">必須</span></label><textarea name="漫画にしたい内容" required placeholder="例：社員インタビューの記事を、採用ページに載せる漫画にしたい"></textarea></div>
+        <div class="form-group"><label>使う場所</label><input type="text" name="使う場所" placeholder="例：採用サイト、パンフレット、SNS"></div>
+        <div class="form-group"><label>ページ数の目安</label><input type="text" name="ページ数の目安" placeholder="例：4ページ程度、未定"></div>
+        <div class="form-group"><label>ご予算・希望納期</label><input type="text" name="ご予算・希望納期"></div>
+        <button type="submit" class="form-submit">送信する</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-inner">
+    <p class="footer-mission">私たちは、地域の居場所をつくっています。</p>
+    <p class="footer-tag">お仕事・ご寄付・パートナーシップが、活動の継続を支えています。</p>
+    <div class="footer-grid">
+      <div>
+        <h4>団体情報</h4>
+        <p>ボードゲームでツナグ手（ボドツナ）<br>代表：長山 陽司<br>神奈川県藤沢市高倉2209-6 コンコード1-204<br>TEL：090-1081-7447<br>E-mail：miracle.yan80@gmail.com</p>
+      </div>
+      <div>
+        <h4>ページ一覧</h4>
+        <ul>
+          <li><a href="index.html">トップ</a></li>
+          <li><a href="community.html">居場所事業</a></li>
+          <li><a href="gakudo.html">学童向けイベント</a></li>
+          <li><a href="game-creation.html">ゲーム化事業</a></li>
+          <li><a href="manga.html">漫画制作</a></li>
+          <li><a href="training.html">法人研修</a></li>
+          <li><a href="sponsor.html">パートナー募集</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>SNS</h4>
+        <ul>
+          <li><a href="https://www.facebook.com/youjl.nagayama" target="_blank">Facebook</a></li>
+          <li><a href="https://x.com/nagayama_sales" target="_blank">X</a></li>
+          <li><a href="https://www.instagram.com/yoji.nagayama/" target="_blank">Instagram</a></li>
+          <li><a href="https://note.com/ynagayama" target="_blank">note</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-copy">© ボードゲームでツナグ手</p>
+  </div>
+</footer>
+
+</body>
+</html>

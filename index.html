@@ -405,6 +405,11 @@
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
 }
+@media (min-width: 1000px) {  /* 5枚を3枚＋2枚で並べる */
+  .support-mechanisms { grid-template-columns: repeat(6, 1fr); row-gap: 32px; }
+  .support-mechanisms > .mechanism { grid-column: span 2; }
+  .support-mechanisms > .mechanism:nth-child(n+4) { grid-column: span 3; }
+}
 .mechanism {
   background: white;
   padding: 28px 24px;
@@ -977,6 +982,7 @@
       <li><a href="community.html">居場所事業</a></li>
       <li><a href="gakudo.html">学童イベント</a></li>
       <li><a href="game-creation.html">ゲーム化事業</a></li>
+      <li><a href="manga.html">漫画制作</a></li>
       <li><a href="training.html">法人研修</a></li>
       <li><a href="sponsor.html" class="nav-cta">パートナー募集</a></li>
     </ul>
@@ -1188,7 +1194,7 @@
 <section class="activities">
   <div class="container">
     <div class="title-wrap"><h2 class="section-title">居場所を、みんなで支える</h2></div>
-    <p class="section-lead">私たちのメイン活動は、地域に居場所をつくること。<br>その活動を支えるために、4つの仕組みがあります。</p>
+    <p class="section-lead">私たちのメイン活動は、地域に居場所をつくること。<br>その活動を支えるために、5つの仕組みがあります。</p>
 
     <a href="community.html" class="main-activity">
       <span class="main-activity-badge">★ 私たちのメイン活動</span>
@@ -1227,7 +1233,7 @@
 
     <div class="bridge">
       <span class="bridge-arrow">↓</span>
-      <h3>この居場所活動を、<span class="em">4つの仕組み</span>で支えています</h3>
+      <h3>この居場所活動を、<span class="em">5つの仕組み</span>で支えています</h3>
       <p>収益事業とパートナーシップで、参加無料の居場所活動を継続できる構造をつくっています。</p>
     </div>
 
@@ -1265,6 +1271,25 @@
             <li>制度・理念を伝えたい企業の人事・総務</li>
             <li>業務の意義を可視化したい部門</li>
             <li>住民参加型政策を進めたい自治体</li>
+          </ul>
+        </div>
+        <span class="mechanism-link">詳しく見る</span>
+      </a>
+
+      <a href="manga.html" class="mechanism">
+        <span class="mechanism-role">収益で支える</span>
+        <div class="mechanism-thumb">
+          <img src="images/manga-tabeta-card.jpg" alt="制作した漫画「たべたのだあれ」の親子とパグ">
+        </div>
+        <div class="mechanism-icon">✏️</div>
+        <h4>漫画制作</h4>
+        <p class="mechanism-desc">インタビューで伺ったお話や制度の説明文を、読みやすい漫画にします。構成とネームは人が考え、作画にAIを使います。</p>
+        <div class="mechanism-target">
+          <span class="label">こんな組織に</span>
+          <ul>
+            <li>社員の仕事を漫画で伝えたい採用・広報担当者</li>
+            <li>文章では読まれない説明資料がある企業</li>
+            <li>制度を住民に分かりやすく伝えたい自治体</li>
           </ul>
         </div>
         <span class="mechanism-link">詳しく見る</span>
@@ -1309,7 +1334,7 @@
     </div>
 
     <div class="mission-recap">
-      <span class="em">4つの仕組み</span>でいただいた収益・パートナーシップは、<br>
+      <span class="em">5つの仕組み</span>でいただいた収益・パートナーシップは、<br>
       すべて参加無料の<span class="em">居場所活動</span>に回しています。<br>
       お仕事のご依頼・パートナーシップそのものが、地域の居場所を支える行為になります。
     </div>
@@ -1712,6 +1737,7 @@
           <li><a href="community.html">居場所事業</a></li>
           <li><a href="gakudo.html">学童向けイベント</a></li>
           <li><a href="game-creation.html">ゲーム化事業</a></li>
+          <li><a href="manga.html">漫画制作</a></li>
           <li><a href="training.html">法人研修</a></li>
           <li><a href="sponsor.html">パートナー募集</a></li>
         </ul>

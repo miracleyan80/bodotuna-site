@@ -597,6 +597,20 @@ footer {
   .plan-card { border-right: none; border-bottom: 1px solid var(--border); }
   .plan-card:last-child { border-bottom: none; }
 }
+
+/* ===== スマホ・タブレットのメニュー（開閉は nav.js） ===== */
+@media (max-width: 960px) {
+  .nav { position: relative; }
+  .nav-links { display: none; }
+  .menu-toggle { display: block; min-width: 44px; min-height: 44px; line-height: 1; }
+  .nav-links.open {
+    display: flex; flex-direction: column; gap: 0;
+    position: absolute; top: 100%; left: 0; right: 0;
+    background: var(--navy); border-bottom: 3px solid var(--gold);
+    padding: 6px 20px 18px; box-shadow: 0 12px 20px rgba(0,0,0,0.14);
+  }
+  .nav-links.open a { display: block; padding: 13px 4px; font-size: 16px; border-bottom: 1px solid rgba(255,255,255,0.15); }
+}
 </style>
 <style>
 /* ===== イラスト（2026-10-11 追加） ===== */
@@ -1054,5 +1068,6 @@ footer {
   </div>
 </footer>
 
+<script src="nav.js"></script>
 </body>
 </html>

@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>漫画制作（AI作画）｜ボードゲームでツナグ手</title>
-<meta name="description" content="インタビューで伺ったお話や制度の説明文を漫画にします。構成とネームは人が考え、作画にAIを使います。採用広報・社内向け資料・サービス紹介の漫画制作のご相談を受け付けています。">
+<meta name="description" content="インタビューで伺ったお話や制度の説明文を漫画にします。構成とネームは人が考え、作画にAIを使います。個人のお話は1本5万円から。制作した漫画とショートアニメの作品集、料金を掲載しています。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=20261217">
 <style>
-.subpage-hero p, .mission-reminder { text-wrap: balance; }
+.subpage-hero p, .section-lead, .mission-reminder { text-wrap: balance; }
 .mg-flow figcaption span { display: inline-block; }
 .mg-flow { display: grid; grid-template-columns: 1fr 28px 1fr 28px 1fr; gap: 14px; align-items: center; max-width: 660px; margin: 32px auto 0; }
 .mg-flow figure { margin: 0; text-align: center; }
@@ -19,11 +19,27 @@
 .mg-flow .arw { color: var(--orange); font-size: 26px; font-weight: 900; text-align: center; }
 .mg-hero { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; max-width: 720px; margin: 32px auto 0; }
 .mg-hero img { width: 100%; border-radius: 12px; border: 4px solid white; box-shadow: 0 5px 0 rgba(91,70,54,0.14); }
-.mg-work { display: grid; grid-template-columns: 260px 1fr; gap: 30px; align-items: center; }
-.mg-work img { width: 100%; border-radius: 12px; border: 2px solid var(--border); }
+.mg-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; }
+.mg-works { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.mg-card { background: white; border: 3px solid var(--border); border-radius: 20px; padding: 18px; display: flex; flex-direction: column; }
+.mg-pics { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: center; width: 100%; max-width: 408px; margin: 0 auto 14px; }
+.mg-pics.film { grid-template-columns: 35fr 65fr; }
+.mg-pics img { width: 100%; height: auto; border-radius: 10px; border: 2px solid var(--border); }
+.mg-card h3 { font-size: 18px; font-weight: 900; line-height: 1.5; margin-bottom: 4px; }
+.mg-kind { font-size: 14px; font-weight: 800; color: var(--orange-deep); margin-bottom: 8px; }
+.mg-card p.mg-text { font-size: 15px; line-height: 1.8; margin-bottom: 14px; }
+.mg-links { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px; margin-top: auto; }
+.mg-links .mg-btn { font-size: 15px; padding: 8px 18px; }
 .mg-btn { display: inline-block; background: var(--orange-deep); color: white; font-weight: 800; font-size: 16px; padding: 10px 24px; border-radius: 999px; }
 .mg-btn:hover { background: var(--brown); color: white; }
-.mg-price { max-width: 420px; margin: 0 auto; }
+.mg-btn.sub { background: white; color: var(--brown); box-shadow: inset 0 0 0 2px var(--brown); }
+.mg-btn.sub:hover { background: var(--yellow-light); color: var(--brown); }
+.mg-prices { align-items: stretch; }
+.mg-prices .price-card { padding: 28px 22px; }
+.mg-prices .price-card.featured { transform: none; }
+.mg-prices .price { color: var(--orange-deep); }
+.mg-prices .price small { font-size: 18px; }
+.mg-cta { text-align: center; margin: 28px 0 32px; }
 .mg-note { text-align: center; font-size: 15px; color: var(--brown-light); margin: 24px 0; }
 .mg-role { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 800px; margin: 0 auto; }
 .mg-role > div { background: white; border: 3px solid var(--border); border-radius: 20px; padding: 24px 26px; }
@@ -37,8 +53,7 @@
   .mg-role { grid-template-columns: 1fr; }
   .mg-hero { gap: 6px; }
   .mg-hero img { border-width: 2px; border-radius: 8px; }
-  .mg-work { grid-template-columns: 1fr; }
-  .mg-work > a { max-width: 240px; margin: 0 auto; }
+  .mg-works { grid-template-columns: 1fr; }
 }
 </style>
 </head>
@@ -70,29 +85,100 @@
       インタビューで伺ったお話や制度の説明文を、漫画にします。<br>
       構成とネームは人が考え、作画にAIを使います。
     </p>
+    <div class="mg-jump">
+      <a href="#works" class="mg-btn">作品を見る</a>
+      <a href="#price" class="mg-btn">料金を見る</a>
+      <a href="#contact" class="mg-btn sub">無料で相談する</a>
+    </div>
     <div class="mg-hero">
-      <img src="images/manga-tabeta-02.jpg" alt="漫画「たべたのだあれ」2ページ目。女の子がパグのゲームに駆け寄る場面">
       <img src="images/manga-tabeta-03.jpg" alt="漫画「たべたのだあれ」3ページ目。パグを押すとベロが出て、親子が驚く場面">
+      <img src="images/manga-strike-10.jpg" alt="漫画「ストライク」10ページ目。サイコロを投げた大人が負けて叫ぶ場面">
       <img src="images/manga-tabeta-10.jpg" alt="漫画「たべたのだあれ」10ページ目。女の子がパグをほおに寄せて笑う場面">
     </div>
   </div>
 </section>
 
-<section style="background: var(--cream);">
+<section id="works" style="background: var(--cream);">
   <div class="container">
-    <div class="title-wrap"><h2 class="section-title">制作した漫画</h2></div>
-    <div class="content-block mg-work">
-      <a href="https://note.com/ynagayama/n/n4b55f9e9c4ba" target="_blank" rel="noopener"><img src="images/manga-tabeta-01.jpg" alt="漫画「たべたのだあれ」の1ページ目" loading="lazy"></a>
-      <div>
-        <h3>ボドツナ物語「たべたのだあれ」</h3>
-        <p>ボードゲームのイベントで出会った親子のお話を、10ページの漫画にしました。パグのゲームを気に入った女の子が、次の週に別の会場まで会いに来てくれた、実際の出来事です。</p>
-        <p><a href="https://note.com/ynagayama/n/n4b55f9e9c4ba" target="_blank" rel="noopener" class="mg-btn">全10ページを読む（note）→</a></p>
+    <div class="title-wrap"><h2 class="section-title">作品集</h2></div>
+    <p class="section-lead">漫画、ショートアニメ、ポスター、ホームページの制作例です。</p>
+    <div class="mg-works">
+      <div class="mg-card">
+        <div class="mg-pics"><img src="images/manga-strike-01.jpg" alt="漫画「ストライク」1ページ目" loading="lazy"><img src="images/manga-strike-10.jpg" alt="漫画「ストライク」10ページ目" loading="lazy"></div>
+        <h3>ボドツナ物語「4歳が、大人に勝った日」</h3>
+        <p class="mg-kind">漫画 12ページ ＋ ショートアニメ 約1分</p>
+        <p class="mg-text">サイコロのゲーム「ストライク」で、4歳の男の子が大人に勝ったお話です。</p>
+        <div class="mg-links"><a href="https://note.com/ynagayama/n/n5860cffc4060" target="_blank" rel="noopener" class="mg-btn">漫画を読む</a><a href="https://www.youtube.com/shorts/4XnQdb0_eIU" target="_blank" rel="noopener" class="mg-btn sub">アニメを見る</a></div>
       </div>
+      <div class="mg-card">
+        <div class="mg-pics"><img src="images/manga-tabeta-01.jpg" alt="漫画「たべたのだあれ」1ページ目" loading="lazy"><img src="images/manga-tabeta-02.jpg" alt="漫画「たべたのだあれ」2ページ目" loading="lazy"></div>
+        <h3>ボドツナ物語「たべたのだあれ」</h3>
+        <p class="mg-kind">漫画 10ページ ＋ ショートアニメ 約1分</p>
+        <p class="mg-text">パグのゲームを気に入った女の子が、次の週に別の会場まで会いに来てくれたお話です。</p>
+        <div class="mg-links"><a href="https://note.com/ynagayama/n/n4b55f9e9c4ba" target="_blank" rel="noopener" class="mg-btn">漫画を読む</a><a href="https://www.youtube.com/shorts/Dq2Nq-Mph54" target="_blank" rel="noopener" class="mg-btn sub">アニメを見る</a></div>
+      </div>
+      <div class="mg-card">
+        <div class="mg-pics"><img src="images/manga-hannin-01.jpg" alt="漫画「犯人は踊る」1ページ目" loading="lazy"><img src="images/manga-hannin-kao.jpg" alt="漫画「犯人は踊る」の男の子と女の子" loading="lazy"></div>
+        <h3>ボドツナ物語「それ言ったら面白くない」</h3>
+        <p class="mg-kind">漫画 11ページ</p>
+        <p class="mg-text">カードゲーム「犯人は踊る」で、つい犯人の場所を言ってしまう男の子が、言わずにがまんできるようになるまでのお話です。</p>
+      </div>
+      <div class="mg-card">
+        <div class="mg-pics film"><img src="images/hazenoki-poster.jpg" alt="映画「ハゼノキの友人たち」のポスター" loading="lazy"><img src="images/hazenoki-site.jpg" alt="映画「ハゼノキの友人たち」のホームページ" loading="lazy"></div>
+        <h3>映画「ハゼノキの友人たち」</h3>
+        <p class="mg-kind">ポスター ＋ ホームページ</p>
+        <p class="mg-text">藤沢の街と人が作る映画の、ポスターとホームページを制作しました。</p>
+        <div class="mg-links"><a href="https://hazenoki-film.github.io/" target="_blank" rel="noopener" class="mg-btn">ホームページを見る</a></div>
+      </div>
+    </div>
+    <div class="mg-cta" style="margin-bottom: 0;"><a href="#price" class="mg-btn">料金を見る</a></div>
+  </div>
+</section>
+
+<section id="price">
+  <div class="container">
+    <div class="title-wrap"><h2 class="section-title">料金</h2></div>
+    <div class="price-grid mg-prices">
+      <div class="price-card featured">
+        <h4>個人のお話を漫画に</h4>
+        <div class="price"><small>1本</small> 5万円〜</div>
+        <p class="price-sub">6ページまで</p>
+        <ul>
+          <li>お話を伺うインタビュー</li>
+          <li>構成とネームの作成</li>
+          <li>作画とセリフ入れ</li>
+        </ul>
+      </div>
+      <div class="price-card">
+        <h4>会社・団体の漫画</h4>
+        <div class="price"><small>1本</small> 10万円〜</div>
+        <p class="price-sub">12ページまで</p>
+        <ul>
+          <li>打ち合わせ、記事や資料の確認</li>
+          <li>構成とネームの作成</li>
+          <li>作画とセリフ入れ</li>
+        </ul>
+      </div>
+      <div class="price-card">
+        <h4>漫画をショートアニメに</h4>
+        <div class="price"><small>1本</small> 5万円〜</div>
+        <p class="price-sub">約1分・縦型。漫画の料金に追加</p>
+        <ul>
+          <li>漫画をもとにした動画の構成</li>
+          <li>絵の動きの作成</li>
+          <li>声と音楽入れ</li>
+        </ul>
+      </div>
+    </div>
+    <p class="mg-note">※ 金額は税抜表記です。内容やページ数により変わります。<br>※ ポスターやホームページなど、そのほかのご依頼もお見積りします。お見積りは無料です。</p>
+    <div class="mg-cta"><a href="#contact" class="mg-btn">無料で相談する</a></div>
+    <div class="mission-reminder">
+      ご依頼で得た収益は、<strong>地域の居場所活動</strong>を続けるための運営資金に充てています。
     </div>
   </div>
 </section>
 
-<section>
+<section style="background: var(--cream);">
   <div class="container">
     <div class="title-wrap"><h2 class="section-title">こんなときに、ご相談ください</h2></div>
     <div class="content-block">
@@ -108,7 +194,7 @@
   </div>
 </section>
 
-<section style="background: var(--cream);">
+<section>
   <div class="container">
     <div class="title-wrap"><h2 class="section-title">人が考えて、AIで描きます</h2></div>
     <div class="mg-role">
@@ -141,30 +227,10 @@
 
 <section>
   <div class="container">
-    <div class="title-wrap"><h2 class="section-title">料金目安</h2></div>
-    <div class="price-card featured mg-price">
-      <h4>個人のお話を漫画にする場合</h4>
-      <div class="price">1本 5万円〜</div>
-      <p class="price-sub">インタビューから漫画の納品まで</p>
-      <ul>
-        <li>お話を伺うインタビュー</li>
-        <li>構成とネームの作成</li>
-        <li>作画とセリフ入れ</li>
-      </ul>
-    </div>
-    <p class="mg-note">※ 金額は税抜表記です。内容やページ数により変わります。<br>※ 記事や資料をもとにした漫画など、そのほかのご依頼もお見積りします。お見積りは無料です。</p>
-    <div class="mission-reminder">
-      ご依頼で得た収益は、<strong>地域の居場所活動</strong>を続けるための運営資金に充てています。
-    </div>
-  </div>
-</section>
-
-<section style="background: var(--cream);">
-  <div class="container">
     <div class="title-wrap"><h2 class="section-title">よくあるご質問</h2></div>
     <div class="faq-list">
       <div class="faq-item"><p class="faq-q">漫画の元になる文章がなくても依頼できますか？</p><p class="faq-a">ご依頼いただけます。お話を伺い、漫画にする内容を一緒にまとめます。</p></div>
-      <div class="faq-item"><p class="faq-q">制作費用はどのくらいかかりますか？</p><p class="faq-a">個人のお話を伺って漫画にする場合は、1本5万円からです。内容によって変わりますので、まずは無料相談でご要望をお聞かせください。</p></div>
+      <div class="faq-item"><p class="faq-q">制作費用はどのくらいかかりますか？</p><p class="faq-a">個人のお話は1本5万円から、会社・団体の漫画は1本10万円からです。漫画をショートアニメにする場合は、5万円からの追加になります。内容によって変わりますので、まずは無料相談でご要望をお聞かせください。</p></div>
       <div class="faq-item"><p class="faq-q">AIを使っていることは公表する必要がありますか？</p><p class="faq-a">掲載先によって決まりが異なります。掲載先の決まりを確認したうえで、表記のしかたを一緒に決めます。</p></div>
       <div class="faq-item"><p class="faq-q">完成した漫画の著作権はどうなりますか？</p><p class="faq-a">使用できる範囲と権利の扱いは、制作を始める前に書面で取り決めます。AIで作った絵は、著作権が認められない場合があります。その点も事前にご説明します。</p></div>
       <div class="faq-item"><p class="faq-q">好きな漫画家の絵柄に似せてもらえますか？</p><p class="faq-a">実在する作家や作品に似せた絵柄のご依頼は、お受けしていません。目的に合う絵柄を、一からご提案します。</p></div>
@@ -191,6 +257,7 @@
         <div class="form-group"><label>会社・団体名</label><input type="text" name="会社・団体名"></div>
         <div class="form-group"><label>お名前<span class="required">必須</span></label><input type="text" name="お名前" required></div>
         <div class="form-group"><label>メールアドレス<span class="required">必須</span></label><input type="email" name="email" required></div>
+        <div class="form-group"><label>ご相談の種類</label><select name="ご相談の種類"><option value="">選んでください</option><option>個人のお話の漫画</option><option>会社・団体の漫画</option><option>漫画のショートアニメ</option><option>そのほか・未定</option></select></div>
         <div class="form-group"><label>漫画にしたい内容<span class="required">必須</span></label><textarea name="漫画にしたい内容" required placeholder="例：社員インタビューの記事を、採用ページに載せる漫画にしたい"></textarea></div>
         <div class="form-group"><label>使う場所</label><input type="text" name="使う場所" placeholder="例：採用サイト、パンフレット、SNS"></div>
         <div class="form-group"><label>ページ数の目安</label><input type="text" name="ページ数の目安" placeholder="例：4ページ程度、未定"></div>

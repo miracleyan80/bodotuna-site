@@ -28,6 +28,11 @@
 .ik-two .content-block { margin-bottom: 0; }
 @media (max-width: 760px) { .ik-two { grid-template-columns: 1fr; } }
 #sixmonth, #example { scroll-margin-top: 44px; }
+.ik-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
+.ik-stats > div { background: white; border: 3px solid var(--yellow); border-radius: 20px; padding: 22px 12px; text-align: center; }
+.ik-stats strong { display: block; font-size: 30px; font-weight: 900; color: var(--orange-deep); line-height: 1.4; }
+.ik-stats span { font-size: 15px; font-weight: 700; }
+@media (max-width: 600px) { .ik-stats { grid-template-columns: 1fr; gap: 10px; } .ik-stats > div { padding: 14px 12px; } }
 .ik-credit { font-size: 14px; color: var(--brown-light); text-align: center; }
 .ik-link { color: var(--orange-deep); font-weight: 800; }
 @media (max-width: 860px) { .ik-play { grid-template-columns: 1fr 1fr; } }
@@ -196,6 +201,19 @@
 </section>
 
 <section>
+  <div class="container">
+    <div class="title-wrap"><h2 class="section-title">2026年の活動実績</h2></div>
+    <p class="section-lead">ふだんから子どもたちのいる場所へ出向き、一緒にゲームで遊んでいます。</p>
+    <div class="ik-stats">
+      <div><strong>274回</strong><span>1年間のイベント開催</span></div>
+      <div><strong>約8,200人</strong><span>1年間の参加者</span></div>
+      <div><strong>137回</strong><span>うち、学童での開催</span></div>
+    </div>
+    <p class="ik-credit">※ 参加者数は1回30人で計算した概算です。学童は、横浜市・川崎市のキッズクラブ・わくわくプラザです。</p>
+  </div>
+</section>
+
+<section style="background: var(--cream);">
   <div class="container">
     <div class="title-wrap"><h2 class="section-title">よくあるご質問</h2></div>
     <div class="faq-list">

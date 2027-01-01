@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>子どもの意見聴取・まちづくり調査（藤沢市）｜ボードゲームでツナグ手</title>
-<meta name="description" content="藤沢市を拠点に、学童や子ども食堂へ出向き、ボードゲームで子どもたちの意見を聞く調査です。専用ゲームで一度に聞く方法と、約6〜7か月かけてじっくり聞く方法があります。こども基本法にもとづく子どもの意見聴取・意見反映を考える自治体・団体の方へ。">
+<meta name="description" content="藤沢市を拠点に、学童や子ども食堂へ出向き、ボードゲームで子どもたちの意見を聞く調査です。ほしい施設だけでなく、学校にほしい仕組みや、いてほしい大人・専門家の希望も聞けます。専用ゲームで一度に聞く方法と、約6〜7か月かけてじっくり聞く方法があります。こども基本法にもとづく子どもの意見聴取・意見反映を考える自治体・団体の方へ。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800;900&display=swap" rel="stylesheet">
@@ -33,6 +33,23 @@
 .ik-stats strong { display: block; font-size: 30px; font-weight: 900; color: var(--orange-deep); line-height: 1.4; }
 .ik-stats span { font-size: 15px; font-weight: 700; }
 @media (max-width: 600px) { .ik-stats { grid-template-columns: 1fr; gap: 10px; } .ik-stats > div { padding: 14px 12px; } }
+.section-title { font-size: clamp(32px, 3.4vw, 40px); line-height: 1.5; }
+.subpage-hero h1 { font-size: clamp(36px, 4.2vw, 48px); }
+.ik-soft { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-bottom: 24px; }
+.ik-soft > div { background: white; border: 3px solid var(--border); border-radius: 20px; padding: 24px 20px; }
+.ik-soft > .soft { border-color: var(--orange); background: var(--yellow-light); }
+.ik-soft .tag { display: inline-block; background: white; border: 2px solid var(--border); font-size: 14px; font-weight: 800; padding: 1px 12px; border-radius: 999px; margin-bottom: 10px; }
+.ik-soft .soft .tag { background: var(--orange-deep); border-color: var(--orange-deep); color: white; }
+.ik-soft h3 { font-size: 20px; font-weight: 900; line-height: 1.5; margin-bottom: 8px; }
+.ik-soft ul { list-style: none; padding: 0; margin: 0; }
+.ik-soft li { font-size: 16px; line-height: 1.7; padding-left: 1.1em; text-indent: -1.1em; margin-bottom: 6px; }
+.ik-soft li::before { content: "・"; display: inline-block; width: 1.1em; text-indent: 0; }
+@media (max-width: 768px) {
+  .section-title { font-size: min(24px, 6.1vw); }
+  .subpage-hero h1 { font-size: min(27px, 6.9vw); }
+  .ik-soft { grid-template-columns: 1fr; gap: 12px; }
+  .ik-soft > div { padding: 18px; }
+}
 .ik-credit { font-size: 14px; color: var(--brown-light); text-align: center; }
 .ik-link { color: var(--orange-deep); font-weight: 800; }
 @media (max-width: 860px) { .ik-play { grid-template-columns: 1fr 1fr; } }
@@ -67,6 +84,7 @@
     <p>
       子どもたちがふだん過ごしている場所へ出向き、<br class="pc">
       ゲームで遊びながら「好き」と「その理由」を聞きます。<br class="pc">
+      <strong>ほしい施設だけでなく、ほしい仕組みや、いてほしい人も聞けます。</strong><br class="pc">
       集めた声を、まちづくりに使える形にまとめます。
     </p>
   </div>
@@ -87,6 +105,34 @@
 
 <section style="background: var(--cream);">
   <div class="container">
+    <div class="title-wrap"><h2 class="section-title">仕組みや人の希望も<span class="nb">聞けます</span></h2></div>
+    <p class="section-lead">まちづくりは、建物や設備だけの話ではありません。「どんな仕組みがほしいか」「どんな人にいてほしいか」という、ソフト面の希望も聞けます。</p>
+    <div class="ik-soft">
+      <div>
+        <span class="tag">ハード面</span>
+        <h3>どんな施設がほしい？</h3>
+        <ul><li>公園、図書館、体育館</li><li>放課後に過ごせる居場所</li><li>休める場所、遊べる場所</li></ul>
+      </div>
+      <div class="soft">
+        <span class="tag">ソフト面</span>
+        <h3>学校に、どんな仕組みがほしい？</h3>
+        <ul><li>困ったときに相談できる仕組み</li><li>疲れたときに休める仕組み</li><li>自分たちでルールを話し合える仕組み</li></ul>
+      </div>
+      <div class="soft">
+        <span class="tag">ソフト面</span>
+        <h3>どんな人に、いてほしい？</h3>
+        <ul><li>話を聞いてくれる大人</li><li>一緒に遊んでくれる大人</li><li>心や体、勉強のことを相談できる専門家</li></ul>
+      </div>
+    </div>
+    <div class="content-block">
+      <p><strong>施設を新しくつくらなくても、仕組みや人の工夫でかなえられる希望があります。</strong>ハード面とソフト面を一緒に聞くことで、できることの選択肢が広がります。</p>
+    </div>
+    <p class="ik-credit">※ 項目は、聞くことができる内容の例です。</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
     <div class="title-wrap"><h2 class="section-title">聞き方は、大きく2つあります</h2></div>
     <p class="section-lead">聞きたい内容によって、合う方法が変わります。進め方や仕様は、ご相談しながら決めます。</p>
     <div class="ik-two">
@@ -106,10 +152,10 @@
   </div>
 </section>
 
-<section>
+<section style="background: var(--cream);">
   <div class="container">
     <div class="title-wrap"><h2 class="section-title">カタログを使った聞き方の例</h2></div>
-    <p class="section-lead">公園、図書館、お店、居場所など、まちにあるものや「あったらいいな」を並べた「まちのカタログ」を使う例です。</p>
+    <p class="section-lead">公園や図書館などの施設だけでなく、「相談できる仕組み」「いてほしい人」なども並べた「まちのカタログ」を使う例です。</p>
     <div class="ik-play">
       <div><span class="num">1</span><h3>カタログを開く</h3><p>写真や絵を見ながら選ぶので、文章を書くのが苦手でも参加できます。</p></div>
       <div><span class="num">2</span><h3>好きな順を決める</h3><p>1人が好きな順番を決めて、ほかの人に見えないようにカードを置きます。</p></div>
@@ -130,7 +176,7 @@
   </div>
 </section>
 
-<section id="sixmonth" style="background: var(--cream);">
+<section id="sixmonth">
   <div class="container">
     <div class="title-wrap"><h2 class="section-title">じっくり聞く場合の進め方</h2></div>
     <p class="section-lead">期間、伺う場所、使うゲームは、テーマに合わせてご相談しながら決めます。</p>
@@ -160,7 +206,7 @@
   </div>
 </section>
 
-<section>
+<section style="background: var(--cream);">
   <div class="container">
     <div class="title-wrap"><h2 class="section-title">料金とお渡しするもの</h2></div>
     <div class="price-card featured ik-price">
@@ -184,7 +230,7 @@
   </div>
 </section>
 
-<section id="example" style="background: var(--cream);">
+<section id="example">
   <div class="container">
     <div class="title-wrap"><h2 class="section-title">専用ゲームで一度に聞いた例</h2></div>
     <div class="content-block">
@@ -201,7 +247,7 @@
   </div>
 </section>
 
-<section>
+<section style="background: var(--cream);">
   <div class="container">
     <div class="title-wrap"><h2 class="section-title">2026年の活動実績</h2></div>
     <p class="section-lead">ふだんから子どもたちのいる場所へ出向き、一緒にゲームで遊んでいます。</p>
@@ -214,7 +260,7 @@
   </div>
 </section>
 
-<section style="background: var(--cream);">
+<section>
   <div class="container">
     <div class="title-wrap"><h2 class="section-title">よくあるご質問</h2></div>
     <div class="faq-list">
@@ -228,7 +274,7 @@
       </div>
       <div class="faq-item">
         <p class="faq-q">どのようなテーマで聞けますか？</p>
-        <p class="faq-a">公園、居場所、放課後の過ごし方、通学路、商店街など、子どもたちの暮らしに関わるテーマに合わせて、カタログや専用ゲームなどの聞き方をご提案します。</p>
+        <p class="faq-a">公園や居場所などの施設のほか、学校にほしい仕組み、いてほしい大人や専門家、放課後の過ごし方など、子どもたちの暮らしに関わるテーマに合わせて、カタログや専用ゲームなどの聞き方をご提案します。</p>
       </div>
     </div>
   </div>
@@ -250,7 +296,7 @@
         <div class="form-group"><label>ご担当者名<span class="required">必須</span></label><input type="text" name="ご担当者名" required></div>
         <div class="form-group"><label>メールアドレス<span class="required">必須</span></label><input type="email" name="email" required></div>
         <div class="form-group"><label>お電話番号</label><input type="tel" name="お電話番号"></div>
-        <div class="form-group"><label>子どもたちに聞きたいこと<span class="required">必須</span></label><textarea name="子どもたちに聞きたいこと" required placeholder="例：公園をつくり直すので、子どもたちの希望を聞きたい"></textarea></div>
+        <div class="form-group"><label>子どもたちに聞きたいこと<span class="required">必須</span></label><textarea name="子どもたちに聞きたいこと" required placeholder="例：学校にほしい仕組みや、いてほしい大人について聞きたい／公園をつくり直すので希望を聞きたい"></textarea></div>
         <div class="form-group"><label>希望時期・ご予算</label><input type="text" name="希望時期・ご予算"></div>
         <button type="submit" class="form-submit">送信する</button>
       </form>

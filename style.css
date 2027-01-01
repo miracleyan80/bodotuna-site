@@ -950,7 +950,7 @@ footer {
 }
 
 /* ===== スマホ・タブレットのメニュー（開閉は nav.js） ===== */
-@media (max-width: 960px) {
+@media (max-width: 1120px) {
   .nav { position: relative; }
   .nav-links { display: none; }
   .menu-toggle { display: block; min-width: 44px; min-height: 44px; line-height: 1; }
